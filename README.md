@@ -20,5 +20,6 @@ Este é um jogo de perguntas e respostas desenvolvido para rodar no terminal uti
 > C) print()  
 > D) input.read()  
 
-## Uso de Inteligência Artificial
-Utilizamos apoio de IA para compreender a estrutura de projetos Dart (`bin/` e `lib/`), configurar o ambiente e implementar boas práticas de leitura e validação de dados no terminal com `stdin.readLineSync()`. Adaptamos o projeto para o tema escolhido e realizamos diversos testes manuais no terminal simulando acertos, erros e entradas inválidas para verificar o funcionamento.
+## Uso de IA
+
+Utilizei também Inteligência Artificial para auxiliar no projeto), configurar o ambiente e implementar boas práticas. Adaptei o projeto para o tema escolhido e realizei diversos testes manuais no terminal simulando acertos, erros e entradas inválidas para verificar o funcionamento.
